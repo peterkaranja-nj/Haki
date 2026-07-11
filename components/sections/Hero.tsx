@@ -62,7 +62,7 @@ export function Hero() {
                 animate={{ y: '0%' }}
                 transition={{ duration: 0.7, delay: 0.18, ease: EASE }}
               >
-                Know your rights.
+                Not just for lawyers.
               </motion.span>
             </span>
             <span style={{ display: 'block', overflow: 'hidden' }}>
@@ -77,7 +77,7 @@ export function Hero() {
                   backgroundImage: 'linear-gradient(90deg, #C8902A, #E8B04A)',
                   WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent',
                 }}>
-                  Use them.
+                  For you.
                   <motion.span
                     initial={{ scaleX: 0 }}
                     animate={{ scaleX: 1 }}

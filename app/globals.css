@@ -388,3 +388,16 @@
     *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
   }
 }
+
+/* Print: isolate the letter as a single page for the Letter Generator's "Download PDF" button */
+@media print {
+  header, footer, .no-print { display: none !important; }
+  .letters-page { min-height: 0 !important; padding-top: 0 !important; background: white !important; }
+  .letters-container { padding: 0 !important; }
+  .print-area {
+    margin: 0 auto !important;
+    box-shadow: none !important;
+    border: none !important;
+  }
+  @page { margin: 12mm; }
+}
